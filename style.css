@@ -1,0 +1,76 @@
+body{
+font-family: Arial, sans-serif;
+background:#f4f4f4;
+padding:20px;
+}
+
+.container{
+max-width:600px;
+margin:auto;
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+h1{
+text-align:center;
+color:green;
+}
+
+input{
+width:100%;
+padding:10px;
+margin-top:10px;
+}
+
+button{
+padding:10px 20px;
+margin-top:10px;
+cursor:pointer;
+}
+
+.buttons{
+display:flex;
+gap:10px;
+}
+
+.transaction{
+padding:10px;
+margin-top:10px;
+border-bottom:1px solid #ddd;
+}
+.customer{
+padding:12px;
+margin-top:10px;
+background:#f8f8f8;
+border-radius:8px;
+border-left:5px solid green;
+}
+
+.customer-name{
+font-weight:bold;
+font-size:18px;
+}
+
+.customer-balance{
+margin-top:5px;
+color:#444;
+}
+.customer{
+padding:12px;
+margin-top:10px;
+background:#f8f8f8;
+border-radius:8px;
+border-left:5px solid green;
+}
+
+.customer-name{
+font-weight:bold;
+font-size:18px;
+}
+
+.customer-balance{
+margin-top:5px;
+color:#444;
+}

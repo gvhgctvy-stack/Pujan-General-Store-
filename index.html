@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head><link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#008000">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pujan General Store</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="script.js"></script>
+
+<body>
+
+<div class="container">
+
+<h1>Pujan General Store</h1>
+
+<input type="text" id="name" placeholder="Customer Name">
+
+<input type="number" id="amount" placeholder="Amount NPR">
+
+<div class="buttons">
+<button onclick="addUdhaar()">Add Udhaar</button>
+<button onclick="addPayment()">Add Payment</button>
+</div>
+
+<h2>Total Balance:
+    <h2>Customer Ledger</h2><button id="installBtn" style="display:none;">
+Install App
+</button>
+<button onclick="downloadPDF()">
+Download PDF Report
+</button>
+
+<input
+type="text"
+id="search"
+placeholder="Search Customer"
+onkeyup="searchCustomer()">
+
+<div id="customerList"></div>
+<span id="balance">0</span> NPR
+</h2>
+
+<div id="transactions"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
